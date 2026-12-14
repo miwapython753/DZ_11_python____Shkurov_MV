@@ -1,0 +1,532 @@
+{
+  "generated_at": "2026-12-14T12:45:10.410371",
+  "source_file": "trafic.json",
+  "vt_mode": "stub",
+  "vt_threshold": 2,
+  "abuseipdb": [
+    {
+      "ip": "102.88.137.213",
+      "score": 100,
+      "total_reports": 17341,
+      "country": "NG",
+      "isp": "MTN Nigeria",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Fixed Line ISP"
+    },
+    {
+      "ip": "103.248.120.6",
+      "score": 100,
+      "total_reports": 29121,
+      "country": "IN",
+      "isp": "Shivansh Infotech pvt Ltd",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Fixed Line ISP"
+    },
+    {
+      "ip": "118.193.45.134",
+      "score": 100,
+      "total_reports": 9211,
+      "country": "HK",
+      "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "176.113.115.100",
+      "score": 0,
+      "total_reports": 0,
+      "country": "DE",
+      "isp": "miriquidi networks GmbH",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "185.220.101.34",
+      "score": 100,
+      "total_reports": 358,
+      "country": "DE",
+      "isp": "Network for Tor-Exit traffic.",
+      "is_tor": true,
+      "is_whitelisted": false,
+      "usage_type": "University/College/School"
+    },
+    {
+      "ip": "193.47.62.152",
+      "score": 100,
+      "total_reports": 14713,
+      "country": "NL",
+      "isp": "BESTDC LIMITED",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "193.47.62.69",
+      "score": 100,
+      "total_reports": 159495,
+      "country": "NL",
+      "isp": "BESTDC LIMITED",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "194.165.16.11",
+      "score": 0,
+      "total_reports": 9,
+      "country": "LV",
+      "isp": "Flyservers S.A.",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "195.178.110.78",
+      "score": 100,
+      "total_reports": 8786,
+      "country": "NL",
+      "isp": "TECHOFF SRV LIMITED",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "35.210.208.132",
+      "score": 100,
+      "total_reports": 1823,
+      "country": "BE",
+      "isp": "Google LLC",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "35.210.216.67",
+      "score": 100,
+      "total_reports": 1428,
+      "country": "BE",
+      "isp": "Google LLC",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "45.148.10.152",
+      "score": 100,
+      "total_reports": 152713,
+      "country": "NL",
+      "isp": "TECHOFF SRV LIMITED",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "45.155.205.233",
+      "score": 0,
+      "total_reports": 0,
+      "country": "RU",
+      "isp": "Cloud Technologies LLC trading as Cloud.ru",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "5.188.86.194",
+      "score": 0,
+      "total_reports": 0,
+      "country": "NL",
+      "isp": "pool for VPS and Cloud hosting",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "58.182.58.128",
+      "score": 100,
+      "total_reports": 3046,
+      "country": "SG",
+      "isp": "Starhub Ltd",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Fixed Line ISP"
+    },
+    {
+      "ip": "80.66.88.145",
+      "score": 0,
+      "total_reports": 0,
+      "country": "RU",
+      "isp": "Gening Nikita Dmitrievich",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "ip": "91.219.236.166",
+      "score": 0,
+      "total_reports": 0,
+      "country": "HU",
+      "isp": "ServerAstra Kft.",
+      "is_tor": false,
+      "is_whitelisted": false,
+      "usage_type": "Data Center/Web Hosting/Transit"
+    }
+  ],
+  "virustotal": [
+    {
+      "ip": "102.88.137.213",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 3,
+        "suspicious": 3,
+        "harmless": 71,
+        "undetected": 8
+      },
+      "reputation": 95,
+      "country": "NL",
+      "as_owner": "Amazon"
+    },
+    {
+      "ip": "103.248.120.6",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 3,
+        "suspicious": 1,
+        "harmless": 64,
+        "undetected": 6
+      },
+      "reputation": 0,
+      "country": "US",
+      "as_owner": "Google LLC"
+    },
+    {
+      "ip": "118.193.45.134",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 3,
+        "suspicious": 2,
+        "harmless": 79,
+        "undetected": 6
+      },
+      "reputation": -64,
+      "country": "NL",
+      "as_owner": "Hetzner"
+    },
+    {
+      "ip": "176.113.115.100",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 4,
+        "suspicious": 2,
+        "harmless": 67,
+        "undetected": 14
+      },
+      "reputation": 71,
+      "country": "DE",
+      "as_owner": "DigitalOcean"
+    },
+    {
+      "ip": "185.220.101.34",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 4,
+        "suspicious": 0,
+        "harmless": 72,
+        "undetected": 10
+      },
+      "reputation": -78,
+      "country": "RU",
+      "as_owner": "Selectel"
+    },
+    {
+      "ip": "193.47.62.152",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 5,
+        "suspicious": 3,
+        "harmless": 71,
+        "undetected": 14
+      },
+      "reputation": -16,
+      "country": "US",
+      "as_owner": "Selectel"
+    },
+    {
+      "ip": "193.47.62.69",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 4,
+        "suspicious": 3,
+        "harmless": 68,
+        "undetected": 9
+      },
+      "reputation": -78,
+      "country": "RU",
+      "as_owner": "Selectel"
+    },
+    {
+      "ip": "194.165.16.11",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 0,
+        "suspicious": 1,
+        "harmless": 64,
+        "undetected": 6
+      },
+      "reputation": -47,
+      "country": "BR",
+      "as_owner": "Hetzner"
+    },
+    {
+      "ip": "195.178.110.78",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 1,
+        "suspicious": 1,
+        "harmless": 75,
+        "undetected": 9
+      },
+      "reputation": 46,
+      "country": "NL",
+      "as_owner": "OVH"
+    },
+    {
+      "ip": "35.210.208.132",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 2,
+        "suspicious": 0,
+        "harmless": 65,
+        "undetected": 5
+      },
+      "reputation": -72,
+      "country": "RU",
+      "as_owner": "DigitalOcean"
+    },
+    {
+      "ip": "35.210.216.67",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 2,
+        "suspicious": 2,
+        "harmless": 65,
+        "undetected": 12
+      },
+      "reputation": -62,
+      "country": "RU",
+      "as_owner": "DigitalOcean"
+    },
+    {
+      "ip": "45.148.10.152",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 0,
+        "suspicious": 1,
+        "harmless": 75,
+        "undetected": 9
+      },
+      "reputation": -31,
+      "country": "RU",
+      "as_owner": "Amazon"
+    },
+    {
+      "ip": "45.155.205.233",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 67,
+        "undetected": 5
+      },
+      "reputation": 84,
+      "country": "RU",
+      "as_owner": "Hetzner"
+    },
+    {
+      "ip": "5.188.86.194",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 1,
+        "suspicious": 1,
+        "harmless": 61,
+        "undetected": 6
+      },
+      "reputation": -20,
+      "country": "FR",
+      "as_owner": "DigitalOcean"
+    },
+    {
+      "ip": "58.182.58.128",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 77,
+        "undetected": 11
+      },
+      "reputation": -13,
+      "country": "BR",
+      "as_owner": "Hetzner"
+    },
+    {
+      "ip": "80.66.88.145",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 1,
+        "suspicious": 2,
+        "harmless": 77,
+        "undetected": 9
+      },
+      "reputation": -9,
+      "country": "US",
+      "as_owner": "Amazon"
+    },
+    {
+      "ip": "91.219.236.166",
+      "is_stub": true,
+      "last_analysis_stats": {
+        "malicious": 1,
+        "suspicious": 2,
+        "harmless": 66,
+        "undetected": 7
+      },
+      "reputation": -44,
+      "country": "NL",
+      "as_owner": "Selectel"
+    }
+  ],
+  "malwarebazaar": [
+    {
+      "sha256": "47c6ba872eea70cf59233fabbdd6d1978cfc75c602d4710b4f3d123e91f91822",
+      "status": "not_found"
+    },
+    {
+      "sha256": "56b941f6dcb769ae6d6995412559012abab830f05d5d8acf2648f7fa48c20833",
+      "status": "not_found"
+    },
+    {
+      "sha256": "63deffbdd4053a38c95221589cc2ddd0595d451808a79432fa9f5476c4542390",
+      "status": "malicious",
+      "signature": "WalkLoader",
+      "file_type": "elf",
+      "tags": [
+        "elf",
+        "Mirai",
+        "WalkLoader"
+      ],
+      "first_seen": "2026-02-24 14:30:17",
+      "reporter": "ClearlyNotB"
+    },
+    {
+      "sha256": "6e1b152e34c76fab5414c4210a28bb5ca47b2155e6205e58e7df78ee9de6cb64",
+      "status": "malicious",
+      "signature": "MorpheusLoader",
+      "file_type": "exe",
+      "tags": [
+        "exe",
+        "MorpheusLoader",
+        "sophos-upd-srv--info"
+      ],
+      "first_seen": "2025-08-08 16:57:53",
+      "reporter": "abuse_ch"
+    },
+    {
+      "sha256": "904435ca3567f78c0b6a0689ff4016fa494ddf00687ec11f94162224d6a3b7a7",
+      "status": "not_found"
+    },
+    {
+      "sha256": "a50528106787ef1cacfc68a83f6d5c364b6df508d0f65fba1a9e03fc8a485c87",
+      "status": "not_found"
+    },
+    {
+      "sha256": "a799d1b1f7239a7bc7fadf0a8a1c7d50c62e144a107458ac3cb08ea63b27b3aa",
+      "status": "not_found"
+    },
+    {
+      "sha256": "afb5161c6f1903013a24a6fcd3b39210df5025f776ea7c35ebc8911fef8e1cca",
+      "status": "not_found"
+    },
+    {
+      "sha256": "ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa",
+      "status": "malicious",
+      "signature": "WannaCry",
+      "file_type": "exe",
+      "tags": [
+        "WannaCry"
+      ],
+      "first_seen": "2020-07-15 08:04:18",
+      "reporter": "JAMESWT_WT"
+    },
+    {
+      "sha256": "f18c2a8922bbe7b8f12980a46cc3548e9a0903a7294206eeb2d01f7923cdb8eb",
+      "status": "not_found"
+    }
+  ],
+  "blocked_ips": [
+    {
+      "ip": "102.88.137.213",
+      "command": "iptables -A INPUT -s 102.88.137.213 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.759641",
+      "mode": "simulation"
+    },
+    {
+      "ip": "103.248.120.6",
+      "command": "iptables -A INPUT -s 103.248.120.6 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.760319",
+      "mode": "simulation"
+    },
+    {
+      "ip": "118.193.45.134",
+      "command": "iptables -A INPUT -s 118.193.45.134 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.761393",
+      "mode": "simulation"
+    },
+    {
+      "ip": "176.113.115.100",
+      "command": "iptables -A INPUT -s 176.113.115.100 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.762014",
+      "mode": "simulation"
+    },
+    {
+      "ip": "185.220.101.34",
+      "command": "iptables -A INPUT -s 185.220.101.34 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.762407",
+      "mode": "simulation"
+    },
+    {
+      "ip": "193.47.62.152",
+      "command": "iptables -A INPUT -s 193.47.62.152 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.762880",
+      "mode": "simulation"
+    },
+    {
+      "ip": "193.47.62.69",
+      "command": "iptables -A INPUT -s 193.47.62.69 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.763726",
+      "mode": "simulation"
+    },
+    {
+      "ip": "35.210.208.132",
+      "command": "iptables -A INPUT -s 35.210.208.132 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.769105",
+      "mode": "simulation"
+    },
+    {
+      "ip": "35.210.216.67",
+      "command": "iptables -A INPUT -s 35.210.216.67 -j DROP",
+      "timestamp": "2026-12-14T12:45:15.770021",
+      "mode": "simulation"
+    }
+  ],
+  "summary": {
+    "total_public_ips": 17,
+    "total_hashes": 10,
+    "vt_malicious": 9,
+    "abuseipdb_high_risk": 11,
+    "malwarebazaar_malicious": 3,
+    "blocked_count": 9
+  }
+}
